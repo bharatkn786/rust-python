@@ -1,0 +1,7 @@
+# =============================================================================
+# Databricks Apps configuration
+# https://docs.databricks.com/en/dev-tools/databricks-apps/index.html
+# =============================================================================
+command:
+  - bash
+  - start.sh

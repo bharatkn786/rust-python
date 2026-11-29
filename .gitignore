@@ -1,0 +1,25 @@
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Node modules
+node_modules/
+frontend/node_modules/
+
+# Runtime data & uploads
+backend/uploads/
+uploads/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Dist / build leftovers
+dist/
+
+# OS / Editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

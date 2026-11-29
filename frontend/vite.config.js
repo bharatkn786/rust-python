@@ -3,6 +3,7 @@ import react from '@vitejs/plugin-react'
 
 export default defineConfig({
   plugins: [react()],
+  // All /api calls go straight to the FastAPI server in dev mode.
   server: {
     port: 5173,
     proxy: {
@@ -11,5 +12,10 @@ export default defineConfig({
         changeOrigin: true,
       },
     },
+  },
+  build: {
+    // Output goes into ../backend/frontend-dist so FastAPI can serve it.
+    outDir: '../backend/frontend-dist',
+    emptyOutDir: true,
   },
 })
